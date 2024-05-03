@@ -1,7 +1,7 @@
 ### 4.24
 1. 发现LLVM不支持LA32r，简单的写了个LA32r的反汇编器框架。目前仅支持一条指令，后续的指令支持工作交给其他队员处理。
-![1871b24d57a0b0dc5bd804fd4a67bf5](https://github.com/RunAllRightteam/proj241-PA_for_LA/assets/24349897/3ebb871c-045a-425f-b386-c9194d4797e6)
 
+![1871b24d57a0b0dc5bd804fd4a67bf5](https://github.com/RunAllRightteam/proj241-PA_for_LA/assets/24349897/3ebb871c-045a-425f-b386-c9194d4797e6)
 
 2. PA 框架代码对 LA 的difftest支持欠缺，有待进一步研究。
 
