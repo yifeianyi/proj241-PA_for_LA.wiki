@@ -20,15 +20,17 @@
 1. 使用向日葵传输文件后发现，Linux的文件从虚拟机拽到Windows再放回Linux时，所有可执行权限和软链接都会丢失。故使用云服务器作为文件中转平台。
    - (一开始选用的方案是gitlab或者github作为中转，尝试时发现远程仓库平台都有文件大小限制，工具链文件压缩打包后仍然后2个多G,严重超出了限制。
    - (git过于强大，删了那个工具链还有记录。。。在本地想把gitlab上的仓库强行回滚发现相关功能好像被ban了，最后捣鼓了半天，没办法，直接删除本地仓库，重新clone
-2. 关闭记录trace。ics-pa 中用来记录追踪同学们编译运行工程的trace，不知道为什么并没有像ysyx的pa那样是独立单开分支追踪的。这种trace节点直接嵌在当前git分支中的形式（如下图），对于团队开发来说就是灾难。。。
+2. 关闭记录trace。ics-pa 中用来记录追踪同学们编译运行工程的trace，不知道为什么并没有像ysyx的pa那样是独立单开分支追踪的。这种trace节点直接嵌在当前git分支中的形式（如下图），对于团队开发来说简直就是灾难。。。
 ![image](https://github.com/yifeianyi/proj241-PA_for_LA/assets/24349897/e6752c69-f5f8-42c6-b336-03f37a132c20)
 
 #### 小结
 Docker真是一个伟大的项目，以后如果还涉及到这种架构适配的脏话，项目开始之初，还是得果断使用Docker。。。这次就算了，用Docker队员们安装、上手适应估计要花大半天时间，现在时间有点紧。
 
-梳理分支、关trace提交。尝试
-
 ### 5.4
+调研适配 LA difftest 的过程中，大概有两套方案：
+1. 使用 重邮大佬cyy的[开源系统模拟器cemu](https://github.com/cyyself/cemu)，该项目支持la32r,并能在上面跑通 Linux 是一个相当完善、可靠的Ref。
+2. 修改 PA 框架已有代码，直接使用 qemu 作为Ref。
+
 difftest适配、iringbuf、mtrace
 ![aed031cbd6afc9c232b33e9fa2d6334a](https://github.com/yifeianyi/proj241-PA_for_LA/assets/24349897/886b0d0c-b9e2-4479-8f60-5b2f51105808)
 
