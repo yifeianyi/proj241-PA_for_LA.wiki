@@ -31,11 +31,15 @@ Docker真是一个伟大的项目，以后如果还涉及到这种架构适配�
 1. 使用 重邮大佬cyy的[开源系统模拟器cemu](https://github.com/cyyself/cemu)，该项目支持la32r,并能在上面跑通 Linux 是一个相当完善、可靠的Ref。
 2. 修改 PA 框架已有代码，直接使用 qemu 作为Ref。
 
-difftest适配、iringbuf、mtrace
+最后在 对cemu的源码、PA qemu-diff源码、qemu的使用方式进行了一番研究后，选择直接在PA框架已有代码的基础上，做LA32r的适配。
+目前适配成果已合并到 pa 的nemu主线中，往后的同学在做相关实验时，仅需要安装配置好qemu-system-loongarch32r 即可。（下图为PR通过邮件截图）
+
 ![aed031cbd6afc9c232b33e9fa2d6334a](https://github.com/yifeianyi/proj241-PA_for_LA/assets/24349897/886b0d0c-b9e2-4479-8f60-5b2f51105808)
 
+因目前工程进度与预期有一定的偏差，故选择不等队员动手，直接上手移植过去已经写好的 iringbuf 和 mtrace 让他们可以更愉快的进行后续开发，追上预期进度。
+
 ### 5.5
-从gitlab换到github
+
 
 ### 5.6
 参考往届 OS 功能赛道的优秀作品对README进行重构。
