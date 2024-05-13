@@ -68,7 +68,8 @@ la32r-QEMU 本地pull了后，qemu好像运行了双核，导致nemu启动diffte
 
 而 两块内存的地址分布为：[0x0,0x7ff_ffff] 和 [0x1c00_0000,0x1c3f_ffff]，所以如果qemu没有开启pg位的话，范围的地址是没有意义。简而言之，要用该qemu作Ref就不能选debug版本，只能用release。
 
-### 5。13
+### 5.13
+
 
 
 
