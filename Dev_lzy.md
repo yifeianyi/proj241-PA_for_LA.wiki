@@ -48,10 +48,20 @@ Docker真是一个伟大的项目，以后如果还涉及到这种架构适配�
 
 ### 5.8
 查看队员指令实现一直卡住的地方，一通分析后发现是 LA32r-QEMU 的实现问题。把分析过程，写成了bug分析报告，并向龙芯的老师反馈。
-报告链接:[la32-QEMU bug分析报告]()。
-目前，该bug已修复。（有点小惊讶，龙芯的老师们反馈速度快得惊人。从问题反馈到bug解决不到一个小时，这技术支持体验是真的相当的好啊
+
+报告原文:[la32-QEMU bug分析报告]()。
+
+目前，该bug已修复。（有点小惊讶，龙芯的老师们反馈速度快得惊人。从问题反馈到bug解决不到一个小时，这技术支持体验是真的相当的好啊。
 
 ![image](https://github.com/yifeianyi/proj241-PA_for_LA/assets/24349897/b7b7d12b-fab9-4932-9fce-9f4cb00e4e22)
+
+#### 待解决问题
+la32r-QEMU 本地pull了后，qemu好像运行了双核，导致nemu启动difftest时指令运行直接卡住，使用-smp属性修改核数无果。
+
+![917e92185aa9797c2719891d9cab1e6](https://github.com/yifeianyi/proj241-PA_for_LA/assets/24349897/28c8fa70-6f4a-47d8-a1ef-9a6a2308a30f)
+
+
+###
 
 
 
