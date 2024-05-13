@@ -61,7 +61,15 @@ la32r-QEMU 本地pull了后，qemu好像运行了双核，导致nemu启动diffte
 ![917e92185aa9797c2719891d9cab1e6](https://github.com/yifeianyi/proj241-PA_for_LA/assets/24349897/28c8fa70-6f4a-47d8-a1ef-9a6a2308a30f)
 
 
-###
+### 5.9
+与龙芯的老师交流后得知， num_node指的是内存区域的块数，后面跟的数字是该内存块的大小。
+
+其中 debug版本 和 release的区别在于，前者支持-bios调试，后者为了在没有bios的情况下直接跑操作系统，直接在初始化时加装已经运行了bios，并开启了csr.crmd的pg位——即：目前访问的都是虚拟内存。
+
+而 两块内存的地址分布为：[0x0,0x7ff_ffff] 和 [0x1c00_0000,0x1c3f_ffff]，所以如果qemu没有开启pg位的话，范围的地址是没有意义。简而言之，要用该qemu作Ref就不能选debug版本，只能用release。
+
+### 5。13
+
 
 
 
