@@ -88,7 +88,7 @@ la32r-QEMU 本地pull了后，qemu好像运行了双核，导致nemu启动diffte
 #### 待解决
 
 ![image](https://github.com/yifeianyi/proj241-PA_for_LA/assets/24349897/558e87cd-cac1-447a-9a07-efd1065ce8ad)
-如上图，当ARCH=Loongarch32r-nemu 时，编译器报 __xstat 找不到，但从工程上找不到该函数的定义和实现，只有stat函数的定义和实现。尝试过其他架构的启动，不存在这个问题，那就只可能是 rt-thread 的编译脚本在编译时链接一些意料之外的情况了。
+如上图，当ARCH=Loongarch32r-nemu 时，编译器报 __xstat 找不到，但从工程上找不到该函数的定义和实现，只有stat函数的定义和实现。尝试过其他架构的启动，不存在这个问题，那就只可能是 rt-thread 的编译脚本在编译时链接出现了一些意料之外的情况了。
 
 由于rt-thread使用的 Python 和 Makefile 这种我不太熟悉的双重脚本构建工程方式，如何通过修改构建脚本以达到调试的目标暂时存在困难。加之pa使用自定义的抽象层替换掉了一部分rt-thread官方的接口，并修改了不少的构建脚本内容，故连参考资料都莫得，有待明天解决处理。
 
