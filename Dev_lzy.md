@@ -143,7 +143,7 @@ la32r-QEMU 本地pull了后，qemu好像运行了双核，导致nemu启动diffte
 结合《MaQueOS》和《计算机系统结构基础》梳理 TLB 的异常处理，并通过gpt学习和分析 Instruction Page Fault、Load Page Fault 和 Store Page Fault的触发和处理过程，进一步理解了 la32r 分页机制整套的处理流程。感觉差不多是时候上手操作了。
 
 #### 感想
-相比 LA 的软件 page table walk，并通过使用CSR和TLB操作指令纯软件的实现 “Cache line”的替换，我还是更喜欢分页机制上硬件只有一个CSR和TLB刷新指令，page table walk和“Cache line”跟 纯Cache操作相差无几的RISC-V（忽然觉得x86都变可爱了QAQ）
+相比 MIPS 和 LA 的软件控制TLB，，我还是更喜欢硬件控制TLB的简洁美（忽然觉得x86都变可爱了QAQ）
 
 ### 7.31
   
