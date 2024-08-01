@@ -137,9 +137,8 @@ la32r-QEMU 本地pull了后，qemu好像运行了双核，导致nemu启动diffte
 ### 7.30
 通过和老师的交流，修正了一些对 la32r分页机制的理解，并发现自己对这套软硬件协同处理机制好像还存在一些问题。。。
 
-<img src="https://github.com/user-attachments/assets/a935bdf5-786c-41a5-99ab-55553c5d217e" alt="image" style="zoom:30%;" />
+<img src="https://github.com/user-attachments/assets/a935bdf5-786c-41a5-99ab-55553c5d217e" alt="image" style="zoom:10%;" />
 
-对比 RISC-V， RV在硬件上只有 satp一个csr，
 
 结合《MaQueOS》和《计算机系统结构基础》梳理 TLB 的异常处理，并通过gpt学习和分析 Instruction Page Fault、Load Page Fault 和 Store Page Fault的触发和处理过程，进一步理解了 la32r 分页机制整套的处理流程。感觉差不多是时候上手操作了。
 
